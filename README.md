@@ -37,7 +37,7 @@ Para entender esse conceito, é importante explicar a diferença entre dados e m
   
 * Não estruturado: Diferente do “Estruturado” o Não estruturado permite que você possa encaixar quantas peças quiser, colocando assim todo tipo de informação de metadados.
 
-* Semiestruturado: Ele séria o meio termo-termo entre os outros dois,ele não é rigido, mas támbem não é baguçado como uma folha em branco. Ele possui “Etiquetas” para dizer o que cada coisa é
+* Semiestruturado: Ele séria o meio-termo entre os outros dois,ele não é rigido, mas támbem não é baguçado como uma folha em branco. Ele possui “Etiquetas” para dizer o que cada coisa é
 
 * Descritivo: Esse metadado é muito importante visto que ele é responsável por etiquetar tudo e separar para que fique tudo de maneira organizada.
 
@@ -57,15 +57,31 @@ Principais vetores de Reconhecimento
 
 # 🚀 Mostrando na Prática 
 
-Como o objetivo desta prática e demonstrar como funciona, vou mostrar os metadados através de uma ferramenta chamada ExifTool, essa ferramente já vem no Kali Linux (Principal ferramenta de Pentest),mais você pode fazer a verificação atráves do seguinte site:
+Minha vez !
 
-https://exifmeta.com/
-
-Basta Colocar a imagem e logo após irá carregar todas as informações sobre a foto. Inclusive se vocÇe quiser saber se a foto que colocou apresenta informações de GPS, basta procurar pela opção “EXIF” e depois procurar pela seguinte informação na tabela esquerda “GPSLatitude”, caso não encontre a sua câmera está bloqueada pra opção de de localização (Não a mude).
-
-Abaixo vou demonstrar uma imagem que bati, cobrindo as informações sensíveis e permitindo apenas a informação de horário em que a mesma foi tirada  
+Como o objetivo desta prática e demonstrar como funciona, vou mostrar os metadados através de uma ferramenta chamada ExifTool, essa ferramente já vem no Kali Linux, (ferramenta de profissionais da segurança). 
+  
+Normalmente as informações estão espalhadas por categorias, mas como o intuito é demonstrar eu fiz questão de deixar separado em verde para facilitar a visualização. Eu Censurei as informações mais importantes, já que eu não quero me expor, mais o mesmo serve como exemplo de demonstração de como funciona os metadados.
 
 
+<p align="center">
+  <img width="500" alt="fotometadados" src="https://github.com/user-attachments/assets/113795c2-1ad5-440b-8582-86de9d32babf" />
+</p>
+
+
+Sua vez !
+
+Como eu não sei a sua experiência na área, basta usar o seguinte site:
+
+⚠️ Dica de Segurança: Como você está enviando sua foto para um site na internet, evite fazer isso com fotos muito íntimas ou documentos ultra-secretos.
+
+[ExifMeta.com](https://exifmeta.com/)
+
+Nele é possível realizar a verificação de matadados  
+  
+Basta colocar a imagem e logo após irá carregar todas as informações sobre a foto. 
+  
+Inclusive se voce quiser saber se a foto que colocou apresenta informações de GPS, basta procurar pela opção “EXIF” e depois procurar pela seguinte informação na tabela esquerda “GPSLatitude”, caso não encontre a sua câmera está bloqueada pra opção de de localização (Não a mude).
 
 
 # 🛡️ Guia de Sanitização (Privacy) / Privacidade  
