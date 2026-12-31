@@ -16,12 +16,12 @@ O que você encontrará aqui:
   
 🛡️ Segurança para Todos: Um espaço onde a Perícia Cibernética e a Privacidade deixam de ser temas de filme e se tornam ferramentas reais para proteger a sua identidade digital.  
   
-"Minha missão é transformar a complexidade da Cybersegurança em clareza, garantindo que a tecnologia seja uma ferramenta de liberdade, e não uma ameaça oculta."  
+"Minha missão é transformar a complexidade da Cibersegurança em clareza, garantindo que a tecnologia seja uma ferramenta de liberdade, e não uma ameaça oculta."  
 
 
 # 🔍 O que são Metadados ?  
 
-Para entender esse conceito, é importante explicar a diferença entre dados e metadados.Os dados são a informação principal, e os metadados são as informações extras que vem atrelados ao dado, um exemplo disso é um livro, os dados seriam o texto/história nele presente, e os metadados seriam a capa, autor e o indice.  
+Para entender esse conceito, é importante explicar a diferença entre dados e metadados.Os dados são a informação principal, e os metadados são as informações extras que vem atrelados ao dado, um exemplo disso é um livro, os dados seriam o texto/história nele presente, e os metadados seriam a capa, autor e o índice.  
 
 #  📑 Qual a função dos metadados ?   
 
@@ -33,35 +33,35 @@ Para entender esse conceito, é importante explicar a diferença entre dados e m
 
 #  🗂️ Tipos de metadados
 
-* Estruturado: Imagine um “Quebra-Cabeças”  nele só pode se encaixado as peças certas, no caso dos metadados estruturados é a mesma coisa, nele já vem uma pré-definição de metadados que podem caber, um exemplo disso séria, CPF, Telefone,Endereço.   
+* Estruturado: Imagine um “Quebra-Cabeças”  nele só podem ser encaixadas as peças certas, no caso dos metadados estruturados é a mesma coisa, nele já vem uma pré-definição de metadados que podem caber, um exemplo disso seria, CPF, Telefone,Endereço.   
   
 * Não estruturado: Diferente do “Estruturado” o Não estruturado permite que você possa encaixar quantas peças quiser, colocando assim todo tipo de informação de metadados.
 
-* Semiestruturado: Ele séria o meio-termo entre os outros dois,ele não é rigido, mas támbem não é baguçado como uma folha em branco. Ele possui “Etiquetas” para dizer o que cada coisa é
+* Semiestruturado: Ele seria o meio-termo entre os outros dois,ele não é rígido, mas também não é bagunçado como uma folha em branco. Ele possui “Etiquetas” para dizer o que cada coisa é
 
 * Descritivo: Esse metadado é muito importante visto que ele é responsável por etiquetar tudo e separar para que fique tudo de maneira organizada.
 
 * Administrativo: O administrativo é responsável por controlar o tempo de vida daquela informação e quem pode mexer nela, como uma data de validade ou mesmo um histórico de quem modificou o arquivo.
 
-#  🕵🏻 Metadados como Vetor de Reconhecimento da Perícia Cibernetica 
+#  🕵🏻 Metadados como Vetor de Reconhecimento da Perícia Cibernética 
 
-Os metadados desempenham um papel crucial na perícia, pois com eles é possível rastrear o passado. Através dessas informações, conseguimos identificar se um documento foi alterado para encobrir rastros ou se a sua história digital condiz com a realidade e sem eles séria como navegar no escuro.
+Os metadados desempenham um papel crucial na perícia, pois com eles é possível rastrear o passado. Através dessas informações, conseguimos identificar se um documento foi alterado para encobrir rastros ou se a sua história digital condiz com a realidade e sem eles seria como navegar no escuro.
 
 Principais vetores de Reconhecimento 
 
 * A Prova Geográfica: Uma simples foto pode revelar as coordenadas de GPS de onde o suspeito estava.
 
-* A Linha do Tempo: Os metados provam se um arquivo foi criado na hora do crime ou se ele foi forjado depois do acontecimento.
+* A Linha do Tempo: Os metadados provam se um arquivo foi criado na hora do crime ou se ele foi forjado depois do acontecimento.
 
-* A Autoria: Eles revelam qual ccomputador ou usuário gerou aquele arquivo, sendo responsável por ligar o crime ao autor. 
+* A Autoria: Eles revelam qual computador ou usuário gerou aquele arquivo, sendo responsável por ligar o crime ao autor. 
 
 # 🚀 Mostrando na Prática 
 
 Minha vez !
 
-Como o objetivo desta prática e demonstrar como funciona, vou mostrar os metadados através de uma ferramenta chamada ExifTool, essa ferramente já vem no Kali Linux, (ferramenta de profissionais da segurança). 
+Como o objetivo desta prática é demonstrar como funciona, vou mostrar os metadados através de uma ferramenta chamada ExifTool, essa ferramenta já vem no Kali Linux, (ferramenta de profissionais da segurança). 
   
-Normalmente as informações estão espalhadas por categorias, mas como o intuito é demonstrar eu fiz questão de deixar separado em verde para facilitar a visualização. Eu Censurei as informações mais importantes, já que eu não quero me expor, mais o mesmo serve como exemplo de demonstração de como funciona os metadados.
+Normalmente as informações estão espalhadas por categorias, mas como o intuito é demonstrar eu fiz questão de deixar separado em verde para facilitar a visualização. Eu Censurei as informações mais importantes, já que eu não quero me expor, mas o mesmo serve como exemplo de demonstração de como funciona os metadados.
 
 
 <p align="center">
@@ -77,11 +77,11 @@ Como eu não sei a sua experiência na área, basta usar o seguinte site:
 
 [ExifMeta.com](https://exifmeta.com/)
 
-Nele é possível realizar a verificação de matadados  
+Nele é possível realizar a verificação de metadados  
   
 Basta colocar a imagem e logo após irá carregar todas as informações sobre a foto. 
   
-Inclusive se voce quiser saber se a foto que colocou apresenta informações de GPS, basta procurar pela opção “EXIF” e depois procurar pela seguinte informação na tabela esquerda “GPSLatitude”, caso não encontre a sua câmera está bloqueada pra opção de de localização (Não a mude).
+Inclusive se você quiser saber se a foto que colocou apresenta informações de GPS, basta procurar pela opção “EXIF” e depois procurar pela seguinte informação na tabela esquerda “GPSLatitude”, caso não encontre a sua câmera está bloqueada para a opção de localização (Não a mude).
 
 
 # 🛡️ Guia de Sanitização (Privacy) / Privacidade  
@@ -93,6 +93,10 @@ Existem formas simples de tirar essa "etiqueta" antes de enviar o arquivo para a
 * No Celular: Antes de enviar uma foto, verifique nas configurações da câmera se a "Localização/GPS" está desativada.
 
 As seguintes ferramentas realizam a "faxina pesada", apagando tudo o que é invisível e deixando apenas o que você realmente quer mostrar.
+
+# ⚖️ Metadados e LGPD
+
+Metadados como autor, localização por GPS e data podem identificar uma pessoa e, nesse caso, são dados pessoais (LGPD, art. 5º, I). Antes de compartilhar arquivos, a organização deve manter apenas o necessário (art. 6º, III) e adotar medidas de segurança (art. 46), como a remoção de metadados.
 
 # 🛠️ Ferramentas
 
